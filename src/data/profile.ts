@@ -9,23 +9,11 @@ export const profileData: ProfileData = {
   role: 'Backend · Server Developer',
   headline:
     '기업 메시징 시스템의 백엔드·서버 개발과 운영 개선을 담당하는 김성봉입니다.',
+  intro:
+    '이전에는 시스템 엔지니어로 고객사 설치·점검과 기술지원을 맡았고, 2023년 10월부터는 백엔드 개발자로 같은 도메인의 시스템을 직접 개발·개선하고 있습니다.',
   email: 'ksbthyls@gmail.com',
   github: 'https://github.com/msintacs',
   githubLabel: 'github.com/msintacs',
-  introBlocks: [
-    {
-      title: 'Java TCP 클라이언트 유지보수 · 안정화',
-      body: '입사 후 고객사 설치형 Java TCP 클라이언트 모듈을 단독으로 담당하며, 재현 조건을 좁혀 요청·응답 처리 구조와 스레드 종료 규약을 개선·배포했습니다.',
-    },
-    {
-      title: 'C 기반 외부 연동 · 중계 서버 운영',
-      body: 'C 기반 메시지 서버에서 외부 규격과 공용 구조체의 충돌을 구현 전 식별해 HTTP/XML 연동 프로세스를 운영에 반영했고, RCS 중계 서버의 메모리 누수와 제어 오류를 분석·수정했습니다.',
-    },
-    {
-      title: 'Spring Boot 배치 · 운영 도구 개선',
-      body: 'Spring Boot 기반 외부 API 데이터 수집 배치를 재구성하고, 대량 조회 시 실패하던 분산 서버 로그 조회를 스트리밍·임시파일 방식으로 전환했습니다.',
-    },
-  ],
   careerIntroSummary: [
     'Java/Spring Boot와 C 기반 기업 메시징 시스템에서 백엔드·서버 개발과 운영 개선 업무를 수행하고 있습니다.',
     '입사 후 고객사 설치형 Java TCP 클라이언트 모듈을 단독으로 담당하며, 재현 조건을 좁혀 요청·응답 처리 구조와 스레드 종료 규약을 개선·배포했습니다.',

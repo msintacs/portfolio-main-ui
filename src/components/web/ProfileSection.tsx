@@ -30,21 +30,14 @@ export default function ProfileSection() {
         </div>
       </div>
 
-      {/* 2. 소제목 + 사실 근거 3블록 */}
-      <div className="space-y-5">
-        {profileData.introBlocks.map((block) => (
-          <div key={block.title} className="space-y-1">
-            <p className="text-[14px] font-semibold tracking-tight text-accent">
-              {block.title}
-            </p>
-            <p className="text-[13.5px] leading-6 text-neutral-600">
-              {block.body}
-            </p>
-          </div>
-        ))}
+      {/* 2. 경력 흐름 소개 문단 + 키워드 */}
+      <div className="space-y-4">
+        <p className="text-[13.5px] leading-7 text-neutral-600">
+          {profileData.intro}
+        </p>
 
         {/* 핵심 키워드 */}
-        <div className="flex flex-wrap gap-2 pt-2">
+        <div className="flex flex-wrap gap-2 pt-1">
           {profileData.summaryKeywords.map((keyword) => (
             <span
               key={keyword}

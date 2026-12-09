@@ -23,7 +23,7 @@ export const coreCapabilities: CoreCapability[] = [
   {
     title: 'C 기반 외부 연동 · 중계 서버 운영',
     description:
-      '기존 서버 구조와 외부 규격의 충돌을 구현 전 식별해 HTTP/XML 연동 프로세스를 구현하며, C 중계 서버의 메모리 누수·제어 오류를 분석해 반영합니다.',
+      '기존 서버 구조와 외부 규격의 충돌을 구현 전 식별해 HTTP/XML 연동 프로세스를 구현하며, C 중계 서버의 메모리 누수·제어 오류를 분석·수정합니다.',
   },
 ];
 

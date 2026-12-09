@@ -64,23 +64,24 @@ export default function PrintResume() {
           </header>
 
           {/* 1. PROFILE */}
-          <div className="mt-5">
+          <div className="mt-6">
             <h2 className="font-display text-[10px] font-bold tracking-[0.16em] text-accent-muted">
               PROFILE
             </h2>
-            <p className="mt-2 text-[13.5px] font-bold leading-snug text-neutral-950">
+            <p className="mt-2 text-[14px] font-bold leading-snug text-neutral-950">
               {profileData.headline}
             </p>
-            <div className="mt-2.5 space-y-2">
-              {profileData.introBlocks.map((block) => (
-                <div key={block.title}>
-                  <p className="text-[11.5px] font-semibold text-accent">
-                    {block.title}
-                  </p>
-                  <p className="mt-0.5 text-[11px] leading-[1.55] text-neutral-600">
-                    {block.body}
-                  </p>
-                </div>
+            <p className="mt-2 text-[11.5px] leading-[1.65] text-neutral-600">
+              {profileData.intro}
+            </p>
+            <div className="mt-3 flex flex-wrap gap-1.5">
+              {profileData.summaryKeywords.map((keyword) => (
+                <span
+                  key={keyword}
+                  className="bg-accent-soft px-2 py-0.5 text-[10px] font-medium text-accent"
+                >
+                  {keyword}
+                </span>
               ))}
             </div>
           </div>

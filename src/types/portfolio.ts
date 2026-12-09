@@ -14,19 +14,14 @@ export interface CoreCapability {
   description: string;
 }
 
-export interface IntroBlock {
-  title: string;
-  body: string;
-}
-
 export interface ProfileData {
   name: string;
   role: string;
   headline: string;
+  intro: string;
   email: string;
   github: string;
   githubLabel: string;
-  introBlocks: IntroBlock[];
   careerIntroSummary: string[];
   summaryKeywords: string[];
   education: EducationItem[];

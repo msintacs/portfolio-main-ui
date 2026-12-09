@@ -102,10 +102,10 @@ export default function App() {
               }
             >
               <svg
-                className={`h-7 w-7 transition-all duration-200 ${
+                className={`h-7 w-7 transition-all ${
                   isActive
-                    ? '-translate-y-1 opacity-0'
-                    : 'group-hover:-translate-y-1 group-hover:opacity-0'
+                    ? '-translate-y-1 opacity-0 duration-100'
+                    : 'duration-150 delay-75 group-hover:-translate-y-1 group-hover:opacity-0 group-hover:delay-0 group-hover:duration-100'
                 }`}
                 viewBox="0 0 24 24"
                 fill="none"
@@ -118,10 +118,10 @@ export default function App() {
               </svg>
             </span>
             <span
-              className={`font-display absolute whitespace-nowrap text-sm font-bold tracking-tight text-accent transition-all duration-200 ${
+              className={`font-display absolute whitespace-nowrap text-sm font-bold tracking-tight text-accent transition-all ${
                 isActive
-                  ? 'translate-y-0 opacity-100'
-                  : 'translate-y-1 opacity-0 group-hover:translate-y-0 group-hover:opacity-100'
+                  ? 'translate-y-0 opacity-100 delay-75 duration-150'
+                  : 'translate-y-1 opacity-0 duration-100 group-hover:translate-y-0 group-hover:opacity-100 group-hover:delay-75 group-hover:duration-150'
               }`}
             >
               {item.label}
