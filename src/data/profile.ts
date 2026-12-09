@@ -10,7 +10,7 @@ export const profileData: ProfileData = {
   headline:
     '기업 메시징 시스템의 백엔드·서버 개발과 운영 개선을 담당하는 김성봉입니다.',
   intro:
-    '이전에는 시스템 엔지니어로 고객사 설치·점검과 기술지원을 맡았고, 2023년 10월부터는 백엔드 개발자로 같은 도메인의 시스템을 직접 개발·개선하고 있습니다.',
+    '고객사 메시징 솔루션의 설치·운영·기술지원을 거쳐, 2023년 10월부터 같은 도메인에서 백엔드 개발자로 일하고 있습니다.',
   email: 'ksbthyls@gmail.com',
   github: 'https://github.com/msintacs',
   githubLabel: 'github.com/msintacs',
