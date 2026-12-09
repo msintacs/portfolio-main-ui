@@ -1,1 +1,64 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  /* 키컬러(#131D3D) 기반 팔레트 — 아래 3줄만 바꾸면 전체 색감이 한 번에 바뀝니다 */
+  --color-accent: #131d3d;        /* 키컬러: 깊은 미드나잇 네이비 */
+  --color-accent-muted: #5a6482;  /* 보조: 채도 낮춘 네이비 그레이 */
+  --color-accent-soft: #f2f4f8;   /* 배경 틴트: 극연한 쿨네이비 */
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(-6px) scale(1.05);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-icon-float {
+  animation: iconFloat 2.2s ease-in-out infinite;
+}
+
+.group:hover .animate-icon-float {
+  animation-play-state: paused;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(19, 29, 61, 0.085) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* PDF 인쇄 전용 규칙 (/print) */
+@page {
+  size: A4;
+  margin: 14mm 16mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
